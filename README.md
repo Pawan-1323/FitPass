@@ -74,7 +74,6 @@ The program creates `members.json` automatically when records are saved. No manu
 7. Delete Member
 8. Total Members
 9. Exit
-10. Run Case Study Tests
 ====================================
 ```
 
@@ -121,7 +120,6 @@ Start → Load saved records → Display menu
 
 ## Testing
 
-Select option 10 to run the built-in tests. Test objects are separate from actual member records.
 
 | Test scenario | Expected result |
 | --- | --- |
