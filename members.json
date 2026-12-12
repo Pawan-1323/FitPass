@@ -1,0 +1,14 @@
+{
+    "next_id": 1002,
+    "members": [
+        {
+            "id": 1001,
+            "name": "Pawan",
+            "plan": "Monthly",
+            "start": "2026-12-11",
+            "expiry": "2027-01-10",
+            "freeze_start": null,
+            "freeze_end": null
+        }
+    ]
+}
